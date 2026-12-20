@@ -50,11 +50,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const typedEl = document.querySelector('.typed-text');
   if (typedEl) {
     const phrases = [
-      'Full Stack Java Developer',
-      'AI & ML Enthusiast',
-      'Python Developer',
-      'Problem Solver',
-    ];
+  'Frontend Developer',
+  'React.js Developer',
+  'React Native Developer',
+];
     let phraseIdx = 0, charIdx = 0, deleting = false;
 
     const type = () => {
